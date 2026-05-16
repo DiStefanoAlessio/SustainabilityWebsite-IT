@@ -1,0 +1,7 @@
+Admin: email admin@admin.it password admin
+
+Editore: email editor@editor.it password editor
+
+Autore: email author@author.it password author
+
+utente: email utente@utente.it password #Anosio#42

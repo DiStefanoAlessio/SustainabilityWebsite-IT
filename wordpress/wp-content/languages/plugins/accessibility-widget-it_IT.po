@@ -1,0 +1,149 @@
+# Translation of Plugins - AccessYes Accessibility Widget for ADA, EAA &amp; WCAG Readiness - Stable (latest release) in Italian
+# This file is distributed under the same license as the Plugins - AccessYes Accessibility Widget for ADA, EAA &amp; WCAG Readiness - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-08-18 12:40:49+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: it\n"
+"Project-Id-Version: Plugins - AccessYes Accessibility Widget for ADA, EAA &amp; WCAG Readiness - Stable (latest release)\n"
+
+#: lite/admin/modules/settings/api/class-api.php:310
+msgid "Widget modules configuration."
+msgstr "Configurazione dei moduli del widget."
+
+#: lite/admin/modules/settings/api/class-api.php:305
+msgid "Primary color in hex format."
+msgstr "Colore principale in formato hex."
+
+#: lite/admin/modules/settings/api/class-api.php:264
+msgid "Widget margins in pixels."
+msgstr "Margini del widget in pixel."
+
+#: lite/admin/modules/settings/api/class-api.php:235
+msgid "Widget position for different devices."
+msgstr "Posizione del widget per i differenti dispositivi."
+
+#: lite/admin/modules/settings/api/class-api.php:230
+msgid "Widget heading."
+msgstr "Intestazione del widget."
+
+#: lite/admin/modules/settings/api/class-api.php:225
+msgid "Widget label."
+msgstr "Etichetta del widget."
+
+#: lite/admin/modules/settings/api/class-api.php:220
+msgid "Icon size in pixels."
+msgstr "Dimensioni dell'icona in pixel."
+
+#: lite/admin/modules/settings/api/class-api.php:215
+msgid "Icon identifier."
+msgstr "Identificativo dell'icona."
+
+#: lite/admin/modules/settings/api/class-api.php:202
+msgid "Widget status."
+msgstr "Stato del widget."
+
+#: lite/admin/modules/settings/api/class-api.php:185
+msgid "Force fetch data"
+msgstr "Forza il recupero dei dati"
+
+#: lite/admin/modules/settings/api/class-api.php:178
+msgid "Limit results to those matching a string."
+msgstr "Limita i risultati alle corrispondenze esatte di una stringa."
+
+#: lite/admin/modules/settings/api/class-api.php:169
+msgid "Maximum number of items to be returned in result set."
+msgstr "Massimo numero di risultati da restituire nella serie di risultati."
+
+#: lite/admin/modules/settings/api/class-api.php:161
+msgid "Current page of the collection."
+msgstr "Pagina corrente dell'elenco."
+
+#: lite/admin/class-admin.php:231
+msgid "Settings"
+msgstr "Impostazioni"
+
+#: lite/admin/class-admin.php:230
+msgid "Support"
+msgstr "Supporto"
+
+#: lite/admin/class-admin.php:171
+msgid "AccessYes"
+msgstr "AccessYes"
+
+#. Author URI of the plugin
+#: accessibility-widget.php
+msgid "https://www.cookieyes.com/"
+msgstr "https://www.cookieyes.com/"
+
+#. Author of the plugin
+#: accessibility-widget.php
+msgid "CookieYes"
+msgstr "CookieYes"
+
+#. Description of the plugin
+#: accessibility-widget.php
+msgid "A simple way to make your website more accessible."
+msgstr "Un modo semplice di rendere il tuo sito più accessibile."
+
+#. Plugin URI of the plugin
+#: accessibility-widget.php
+msgid "https://www.cookieyes.com/accessibility-widget/"
+msgstr "https://www.cookieyes.com/accessibility-widget/"
+
+#. Plugin Name of the plugin
+#: accessibility-widget.php
+msgid "AccessYes Accessibility Widget for ADA, EAA & WCAG Readiness"
+msgstr "AccessYes Accessibility Widget for ADA, EAA & WCAG Readiness"
+
+#: lite/admin/modules/settings/api/class-api.php:248
+msgid "Widget language."
+msgstr "Lingua del widget."
+
+#: lite/includes/class-rest-controller.php:107
+msgid "Sorry, you are not allowed to delete this resource."
+msgstr "Non hai i permessi per eliminare questa risorsa."
+
+#: lite/includes/class-rest-controller.php:93
+msgid "Sorry, you are not allowed to edit this resource."
+msgstr "Non hai i permessi per modificare questa risorsa."
+
+#: lite/includes/class-rest-controller.php:79
+msgid "Sorry, you cannot view this resource."
+msgstr "Non puoi visualizzare questa risorsa."
+
+#: lite/includes/class-rest-controller.php:65
+msgid "Sorry, you are not allowed to create resources."
+msgstr "Non hai i permessi per creare risorse."
+
+#: lite/includes/class-rest-controller.php:51
+msgid "Sorry, you cannot list resources."
+msgstr "Non puoi elencare le risorse."
+
+#: legacy/loader.php:78
+msgid "Title:"
+msgstr "Titolo:"
+
+#: legacy/loader.php:82
+msgid "Resize the following HTML/CSS tags (separate with a comma (,)):"
+msgstr "Ridimensiona i seguenti tag HTML/CSS (separare con una virgola (,)):"
+
+#: legacy/loader.php:90
+msgid "Set controller text (separate with a comma (,)):"
+msgstr "Imposta il testo di controllo (separare con una virgola (,)):"
+
+#: legacy/loader.php:86
+msgid "Set to these sizes (separate with a comma (,)):"
+msgstr "Imposta a queste dimensioni (separare con una virgola (,)):"
+
+#: legacy/loader.php:94
+msgid "Set tooltip text on mouse hover (separate with a comma (,)):"
+msgstr "Imposta il testo del tooltip da visualizzare al passaggio del mouse (separare con una virgola (,)):"
+
+#: lite/admin/class-admin.php:170
+msgid "Accessibility Widget"
+msgstr "Widget accessibilità"
